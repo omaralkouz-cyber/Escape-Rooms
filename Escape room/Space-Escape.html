@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="Space.css">
+  </head>
+  <body>
+    <div id="room">
+      <img id="door" src="Space-Door.png" onclick="tryDoor()">
+      <img id="panel" src="space-passwor.png" onclick="tryLock()">
+      <img id="keylock" src="average-keylock.png" onclick="tryKeylock()">
+      <img id="clipboard" src="Clipboard-Space.png">
+      <img id="password" src="Space-Password.png">
+      <img id="button1" src="button1.png" onclick="tryButton1()">
+      <img id="button2" src="button2.png" onclick="tryButton2()">
+      <img id="button3" src="button3.png" onclick="tryButton3()">
+      <img id="button4" src="button4.png" onclick="tryButton4()">
+      <img id="button5" src="button5.png" onclick="tryButton5()">
+      <img id="button6" src="button6.png" onclick="tryButton6()">
+      <img id="button7" src="button7.png" onclick="tryButton7()">
+      <img id="button8" src="button8.png" onclick="tryButton8()">
+      <img id="button9" src="button9.png" onclick="tryButton9()">
+      <img id="button0" src="button0.png" onclick="tryButton0()">
+    </div>
+    <button id="escape" onclick="window.location.href = 'average-congrats.html';">ESCAPE!</button>
+     <script>
+var hasKey = false;
+var keyLock = "locked";
+var comboLock = "locked";
+
+function tryDoor() {
+  console.log("You Clicked The Door");
+}
+
+function tryButton1() {
+  console.log("You Clicked The Button");
+  alert("LAND");
+}
+
+function tryButton2() {
+  console.log("You Clicked The Button");
+  alert("CONTROL");
+}
+
+function tryButton3() {
+  console.log("You Clicked The Button");
+  alert("PANEL");
+}
+
+function tryButton4() {
+  console.log("You Clicked The Button");
+  alert("SHUTTLE");
+}
+
+function tryButton5() {
+  console.log("You Clicked The Button");
+  alert("EARTH");
+}
+
+function tryButton6() {
+  console.log("You Clicked The Button");
+  alert("SPACE");
+}
+
+function tryButton7() {
+  console.log("You Clicked The Button");
+  alert("ROCKET");
+}
+
+function tryButton8() {
+  console.log("You Clicked The Button");
+  alert("STAR");
+}
+
+function tryButton9() {
+  console.log("You Clicked The Button");
+  alert("ASTRONOMY");
+}
+
+function tryButton0() {
+  console.log("You Clicked The Button");
+  alert("ON");
+}
+
+function tryLock() {
+  console.log("You Clicked The Lock");
+  var comboTry = prompt("You enter the code on the keypad...");
+  if (comboTry == "LAND ON EARTH") {
+    comboLock = "unlocked";
+    alert("You enter the code and it works! The shuttle lands on Earth!");
+    hasKey = true;
+  } else {
+    alert("You enter the code.... but nothing happens");
+  }
+}
+
+function tryKeylock() {
+  console.log("You Clicked The KeyLock");
+  if (hasKey == true) {
+    keyLock = "unlocked";
+    document.getElementById("escape").style.visibility = "visible";
+    alert("You open the door and escape!");
+  } else {
+    alert("You can't open the door in space!!");
+  }
+}
+
+      </script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  width: 100%;
+  height: 100%; 
+}
+
+#room {
+  margin: 0;
+  padding: 0;
+  width: 1440px;
+  height: 900px;
+  background-image: url(Bedroom-Escape-Room.png);
+}
+
+#room > * {
+  margin: 0;
+  padding: 0;
+  position: absolute;
+}
+
+#door {
+  top: 339px;
+  left: 560px;
+}
+
+#keylock {
+  top: 526px;
+  left: 810px;
+}
+
+#escape {
+  height: 80px;
+  width: 200px;
+  font-size: 25px;
+  font-family: "rockwell";
+  visibility: hidden;
+}
+
+#drawer1 {
+   top: 365px;
+   left:290px;
+}
+
+#drawer2 {
+   top: 365px;
+   left: 910px;
+}
+
+#drawer3 {
+   top: 657px;
+   left: 934px;
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+}

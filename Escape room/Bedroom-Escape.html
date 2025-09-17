@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="Bedroom.css">
+  </head>
+  <body>
+    <div id="room">
+      <img id="door" src="Bedroom-Door.png">
+      <img id="keylock" src="average-keylock.png" onclick="tryKeylock()">
+      <img id="drawer1" src="Drawer-1.png" onclick="tryKey()">
+      <img id="drawer2" src="Drawer-2.png" onclick="tryKey()">
+      <img id="drawer3" src="Correct-Drawer.png" onclick="pickupKey()">
+    <map name="workmap">
+      <area shape="rect" coords="275,380,508,777" onclick="tryKey()">
+      <area shape="rect" coords="290,172,333,250" href="phone.htm">
+      <area shape="rect" coords="337,300,44,45" href="coffee.htm">
+     </map>		
+     </div>
+    <button id="escape" onclick="window.location.href = 'average-congrats.html';">ESCAPE!</button>
+     <script>
+var hasKey = false;
+var keyLock = "locked";
+
+function tryKeylock() {
+  console.log("You Clicked The KeyLock");
+  if (hasKey == true) {
+    keyLock = "unlocked";
+    alert("You Put The Key In The Door And Turn It. The Door Opens.");
+    document.getElementById("escape").style.visibility = "visible";
+  } else {
+    alert("It Looks Like You Need A Key.");
+  }
+}
+
+function tryKey() {
+  console.log("You clicked The Drawer");
+  alert("There's Nothing Here...");
+
+}
+
+function pickupKey() {
+  console.log("You Found A Key");
+  hasKey = true;
+  alert("You Found A Key!");
+}
+
+      </script>
+  </body>
+</html>

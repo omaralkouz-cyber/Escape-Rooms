@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  width: 100%;
+  height: 100%; 
+}
+
+#room {
+  margin: 0;
+  padding: 0;
+  width: 1440px;
+  height: 900px;
+  background-image: url(Space-Escape.Room.png);
+}
+
+#room > * {
+  margin: 0;
+  padding: 0;
+  position: absolute;
+}
+
+#door {
+  top: 339px;
+  left: 421px;
+}
+
+#panel {
+  top: 570px;
+  left: 530px;
+  width: 100px;
+}
+
+#keylock {
+  top: 527px;
+  left: 683px;
+}
+
+#escape {
+  height: 80px;
+  width: 200px;
+  font-size: 25px;
+  font-family: "rockwell";
+  visibility: hidden;
+}
+
+#clipboard {
+  top: 165px;
+  left: 830px;
+  width: 310px;
+}
+
+#password {
+  top: 420px;
+  left: 880px;
+  width: 200px;
+}
+
+#button1 {
+  top: 470px;
+  left: 900px;
+  width: 25px;
+}
+
+#button2 {
+  top: 470px;
+  left: 935px;
+  width: 25px;
+}
+
+#button3 {
+  top: 470px;
+  left: 969px;
+  width: 25px;
+}
+
+#button4 {
+  top: 470px;
+  left: 1002px;
+  width: 25px;
+}
+
+#button5 {
+  top: 470px;
+  left: 1036px;
+  width: 25px;
+}
+
+#button6 {
+  top: 535px;
+  left: 901px;
+  width: 25px;
+}
+
+#button7 {
+  top: 535px;
+  left: 935px;
+  width: 25px;
+}
+
+#button8 {
+  top: 535px;
+  left: 970px;
+  width: 25px;
+}
+
+#button9 {
+  top: 535px;
+  left: 1003px;
+  width: 25px;
+}
+
+#button0 {
+  top: 535px;
+  left: 1038px;
+  width: 25px;
+}
+
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+}

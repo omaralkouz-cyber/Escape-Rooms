@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="average.css">
+  </head>
+  <body>
+    <div id="room">
+      <img id="door" src="average-door.png" onclick="tryDoor()">
+      <img id="lock" src="average-lock.png" onclick="tryLock()">
+      <img id="keylock" src="average-keylock.png" onclick="tryKeylock()">		
+      <img id="key" src="average-key.png" onclick="pickupKey()">
+    </div>
+    <button id="escape" onclick="window.location.href = 'average-congrats.html';">ESCAPE!</button>
+     <script>
+var hasKey = false;
+var keyLock = "locked";
+var comboLock = "locked";
+
+function tryDoor() {
+  console.log("You Clicked The Door");
+}
+
+function tryLock() {
+  console.log("You Clicked The Lock");
+  var comboTry = prompt("You Take The Lock And Put The Code... (3 numbers)");
+  if (comboTry == "429") {
+    comboLock = "unlocked";
+    alert("You Pull On The Lock And It Opens! A Key Pops Out Of It.");
+    document.getElementById("key").style.visibility = "visible";
+  } else {
+    alert("You Pull On The Lock.. But It's Still Locked.");
+  }
+}
+
+function tryKeylock() {
+  console.log("You Clicked The KeyLock");
+  if (hasKey == true) {
+    keyLock = "unlocked";
+    document.getElementById("escape").style.visibility = "visible";
+    alert("You Put The Key In The Door And Turn It. The Door Opens.");
+  } else {
+    alert("It Looks Like You Need A Key.");
+  }
+}
+
+function pickupKey() {
+  console.log("You Picked Up The Key");
+  hasKey = true;
+  alert("You Picked Up The Key.");
+  document.getElementById("key").style.visibility = "hidden";
+}
+
+
+
+      </script>
+  </body>
+</html>

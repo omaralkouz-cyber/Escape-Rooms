@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>
+Escape Rooms Home
+</title>
+<style>
+body {
+background-color: Lavender;
+}
+
+.main:link, .main:visited {
+background-color: MediumSeaGreen;
+color: RebeccaPurple;
+padding: 25px 111px;
+font-family: "Rockwell";
+text-align: center;
+text-decoration: none;
+display: block;						
+float: left;
+}
+
+.main:hover, .main:active {
+background-color: yellow;
+color: black;
+font-family: "Rockwell";
+transition: all .3s ease;
+}
+
+.textheading {
+color: cornflowerblue;
+font-family: "Showcard Gothic";
+font-size: 300%;
+text-decoration: none;
+}
+
+table, th, td {
+border: 5px solid black;
+border-collapse: collapse;
+padding: 25px 140px;
+text-align:center;
+font-family: "Rockwell";
+}
+
+th {
+background-color: MediumSeaGreen;
+}
+
+tr:nth-child(even) {
+background-color: rgb(200, 200, 200);
+}
+
+tr:nth-child(odd) {
+background-color: rgb(140, 140, 140);
+}
+
+.space {
+color: black;
+font-family: "Showcard Gothic";
+font-size: 200%;
+text-decoration: none;
+}
+
+.submarine {
+color: orange;
+font-family: "Showcard Gothic";
+font-size: 200%;
+text-decoration: none;
+}
+
+.bed {
+color: blue;
+font-family: "Showcard Gothic";
+font-size: 200%;
+text-decoration: none;
+}
+</style>
+
+<center>
+<table>
+<tr>
+<th>Success Criteria</th>
+<th>Solution</th>
+<th>Date</th>
+</tr>
+
+<tr>
+<td>Organise with a parent to buy cherry tomato seeds from a shop/market that sells them (e.g. Bunnings, Flower Power, etc.)</td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+
+<tr>
+<td>2<small>nd</small></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+
+<tr>
+<td>3<small>rd</small></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+
+<tr>
+<td>4<small>th</small></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+
+<tr>
+<td>5<small>th</small></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+
+</table>
+</center>
+</body>
+</html>
